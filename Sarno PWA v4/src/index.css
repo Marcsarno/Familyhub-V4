@@ -1,0 +1,114 @@
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 400; src: url('/fonts/HankenGrotesk_063761ea.woff2') format('woff2'); font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 400; src: url('/fonts/HankenGrotesk_dfb46d10.woff2') format('woff2'); font-display: swap; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 400; src: url('/fonts/HankenGrotesk_3694f5cd.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 400; src: url('/fonts/HankenGrotesk_7cc74986.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 500; src: url('/fonts/HankenGrotesk_063761ea.woff2') format('woff2'); font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 500; src: url('/fonts/HankenGrotesk_dfb46d10.woff2') format('woff2'); font-display: swap; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 500; src: url('/fonts/HankenGrotesk_3694f5cd.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 500; src: url('/fonts/HankenGrotesk_7cc74986.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 600; src: url('/fonts/HankenGrotesk_063761ea.woff2') format('woff2'); font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 600; src: url('/fonts/HankenGrotesk_dfb46d10.woff2') format('woff2'); font-display: swap; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 600; src: url('/fonts/HankenGrotesk_3694f5cd.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 600; src: url('/fonts/HankenGrotesk_7cc74986.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 700; src: url('/fonts/HankenGrotesk_063761ea.woff2') format('woff2'); font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 700; src: url('/fonts/HankenGrotesk_dfb46d10.woff2') format('woff2'); font-display: swap; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 700; src: url('/fonts/HankenGrotesk_3694f5cd.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Hanken Grotesk'; font-style: normal; font-weight: 700; src: url('/fonts/HankenGrotesk_7cc74986.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 600; src: url('/fonts/Nunito_f695f2a6.woff2') format('woff2'); font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 600; src: url('/fonts/Nunito_8aa17ec2.woff2') format('woff2'); font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 600; src: url('/fonts/Nunito_1dbe9a24.woff2') format('woff2'); font-display: swap; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 600; src: url('/fonts/Nunito_b5d2ed91.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 600; src: url('/fonts/Nunito_dcffd6b9.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 700; src: url('/fonts/Nunito_f695f2a6.woff2') format('woff2'); font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 700; src: url('/fonts/Nunito_8aa17ec2.woff2') format('woff2'); font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 700; src: url('/fonts/Nunito_1dbe9a24.woff2') format('woff2'); font-display: swap; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 700; src: url('/fonts/Nunito_b5d2ed91.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 700; src: url('/fonts/Nunito_dcffd6b9.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 800; src: url('/fonts/Nunito_f695f2a6.woff2') format('woff2'); font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 800; src: url('/fonts/Nunito_8aa17ec2.woff2') format('woff2'); font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 800; src: url('/fonts/Nunito_1dbe9a24.woff2') format('woff2'); font-display: swap; unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 800; src: url('/fonts/Nunito_b5d2ed91.woff2') format('woff2'); font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Nunito'; font-style: normal; font-weight: 800; src: url('/fonts/Nunito_dcffd6b9.woff2') format('woff2'); font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Phosphor"; font-style: normal; font-weight: normal; src: url('/fonts/Phosphor_2602382c.woff2') format('woff2'); font-display: block; }
+@font-face { font-family: "Phosphor-Fill"; font-style: normal; font-weight: normal; src: url('/fonts/PhosphorFill_79491ced.woff2') format('woff2'); font-display: block; }
+
+  body { margin:0; background:#e7ddcd; font-family:'Hanken Grotesk',sans-serif; -webkit-font-smoothing:antialiased; }
+  .ph,.ph-fill{ line-height:1; display:inline-flex; }
+  .fh-scroll::-webkit-scrollbar, .fh-arow::-webkit-scrollbar{ display:none; }
+  .fh-scroll, .fh-arow{ -ms-overflow-style:none; scrollbar-width:none; }
+  image-slot{ display:block; }
+  textarea.fh-note{ font-family:'Hanken Grotesk',sans-serif; width:100%; box-sizing:border-box; border:none; resize:none; background:transparent; font-size:13.5px; line-height:1.5; color:#2a2520; outline:none; }
+  textarea.fh-note::placeholder{ color:#b8ad9e; }
+  .fh-input, textarea.fh-ta{ font-family:'Hanken Grotesk',sans-serif; width:100%; box-sizing:border-box; border:1.5px solid #e6ddcd; border-radius:12px; padding:11px 13px; font-size:14px; font-weight:500; color:#2a2520; background:#faf7f1; outline:none; }
+  .fh-input:focus, textarea.fh-ta:focus{ border-color:#ef9b78; background:#fff; }
+  textarea.fh-ta{ resize:none; }
+  .fh-input::placeholder, textarea.fh-ta::placeholder{ color:#b8ad9e; }
+  @keyframes fhDrop{ from{ opacity:0; transform:translateY(-6px);} to{ opacity:1; transform:translateY(0);} }
+  @keyframes fhPop{ 0%{ transform:scale(.7);} 55%{ transform:scale(1.2);} 100%{ transform:scale(1);} }
+  @keyframes fhDraw{ from{ stroke-dashoffset:22;} to{ stroke-dashoffset:0;} }
+  @keyframes fhUp{ from{ transform:translateY(100%);} to{ transform:translateY(0);} }
+  @keyframes fhFade{ from{ opacity:0;} to{ opacity:1;} }
+  @keyframes fhScreen{ from{ opacity:0; transform:translateY(8px);} to{ opacity:1; transform:translateY(0);} }
+  .fh-screen{ animation:fhScreen .22s cubic-bezier(.2,.7,.3,1); }
+
+html,body{ margin:0; padding:0; }
+.fh-stage{ position:fixed; inset:0; width:100%; height:100vh; height:var(--fhh,100vh); background:#f7f3eb; overflow:hidden; }
+.fh-frame{ position:relative; width:100%; height:100%; background:#f7f3eb; overflow:hidden; display:flex; flex-direction:column; box-sizing:border-box; z-index:1; }
+.fh-frame > div:nth-child(2){ flex:1; min-height:0; }
+/* Any stray active-tab panel DC renders as a stage sibling: overlay it full-screen on top */
+.fh-stage > div:not(.fh-frame):not(.fh-statusbar){ position:absolute; inset:0; height:100%; background:#f7f3eb; overflow:hidden; z-index:2; display:flex; flex-direction:column; padding-top:30px; box-sizing:border-box; }
+@media (min-width:769px){
+  .fh-stage{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; padding:24px; background:#e7e0d2; overflow:hidden; }
+  .fh-frame{ width:390px; height:844px; max-height:calc(100vh - 48px); border-radius:46px; box-shadow:0 28px 64px -20px rgba(70,55,35,.42), 0 0 0 1px rgba(120,100,80,.06); }
+  .fh-stage > div:not(.fh-frame):not(.fh-statusbar){ position:absolute; inset:auto; width:390px; height:844px; max-height:calc(100vh - 48px); border-radius:46px; overflow:hidden; padding-top:30px; box-sizing:border-box; }
+}
+.fh-lbl{ font-size:9.5px; color:#9a8e7e; font-weight:800; letter-spacing:.04em; margin-bottom:4px; text-transform:uppercase; }
+.fh-scroll{ padding-bottom:96px !important; }
+.fh-mini{ width:100%; box-sizing:border-box; font-family:'Hanken Grotesk',sans-serif; font-size:13px; font-weight:600; color:#2a2520; background:#faf7f2; border:1px solid #ece2d4; border-radius:10px; padding:8px 9px; }
+.fh-mini:focus{ outline:none; border-color:#d8c9ee; }
+.fh-sel{ width:100%; box-sizing:border-box; font-family:'Hanken Grotesk',sans-serif; font-size:13px; font-weight:700; color:#2a2520; background:#faf7f2; border:1px solid #ece2d4; border-radius:10px; padding:8px 26px 8px 9px; cursor:pointer; -webkit-appearance:none; appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 10 10'%3E%3Cpath d='M2 3.5 L5 6.5 L8 3.5' stroke='%239a8e7e' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 9px center; }
+.fh-sel:focus{ outline:none; border-color:#d8c9ee; }
+@keyframes fhDown{from{transform:translateY(-100%);}to{transform:translateY(0);}}
+
+/* ---- PWA native-feel layer (additive; does not alter prototype visuals) ---- */
+html, body { overscroll-behavior: contain; }
+body { -webkit-tap-highlight-color: transparent; }
+.fh-frame, .fh-stage { -webkit-user-select: none; user-select: none; }
+input, textarea, select, [data-selectable] { -webkit-user-select: text; user-select: text; }
+/* Status-bar spacer: real safe-area inset on device, fixed chrome height in the desktop phone-frame preview. */
+.fh-sbspacer { flex: none; height: 30px; }
+@media (max-width: 768px) {
+  .fh-sbspacer { height: env(safe-area-inset-top); }
+  .fh-safe-bottom { padding-bottom: calc(22px + env(safe-area-inset-bottom)) !important; }
+  .fh-nav-safe { height: calc(58px + env(safe-area-inset-bottom)) !important; }
+  .fh-scroll { padding-bottom: calc(76px + env(safe-area-inset-bottom)) !important; }
+}
+
+/* ---- iPhone touch feel ---- */
+* { -webkit-touch-callout: none; }
+html { touch-action: manipulation; -webkit-text-size-adjust: 100%; }
+img { -webkit-user-drag: none; }
+/* native-style press feedback: touch.js adds .fh-pressed to the nearest
+   .fh-tap only (never ancestors/scrims -> no full-sheet ghosting) */
+.fh-tap { transition: opacity .12s ease; }
+.fh-tap.fh-pressed { opacity: .68; }
+
+/* swipe-to-delete rows (bell + For You): horizontal handled by touch.js */
+.fh-swipe { touch-action: pan-y; will-change: transform; }
+
+/* portrait lock: gentle full-screen overlay on rotated touch devices */
+.fh-rotate-lock { display: none; }
+@media (orientation: landscape) and (hover: none) and (pointer: coarse) {
+  .fh-rotate-lock {
+    display: flex; position: fixed; inset: 0; z-index: 9999;
+    background: #f7f3eb; flex-direction: column; align-items: center;
+    justify-content: center; gap: 14px; text-align: center; padding: 30px;
+  }
+}
+/* the sheet grab bar is now a live affordance; give it a touch-friendly hit area */
+.fh-sheet { will-change: transform; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+/* prototype's style-active button press effect */
+.fh-pressable:active { transform: scale(.98); }
